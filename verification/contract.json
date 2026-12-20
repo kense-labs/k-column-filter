@@ -1,0 +1,8 @@
+{
+  "scope": "向量化列筛选内核，支持 EQ/GT/GE/LT 比较并遵循 SQL 三值逻辑（NULL 行永不满足条件），返回命中掩码与计数。",
+  "domain": "比较符 0..4、有效位图 0..7 与阈值 1..2 共 40 组向量筛选。",
+  "mutant": [
+    "        if valid && core::cmp_val(op, vals[i], rhs) {",
+    "        if core::cmp_val(op, vals[i], rhs) {"
+  ]
+}
