@@ -1,4 +1,4 @@
-namespace core;
+namespace column_filter_core;
 
 import std;
 

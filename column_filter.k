@@ -1,7 +1,7 @@
 namespace column_filter;
 
 import std;
-import .internal.core;
+import .internal.column_filter_core;
 
 struct FilterOut {
     ok:      bool = false,
@@ -23,7 +23,7 @@ fn filter_rows(vals: const i64[:], valid_mask: i64, n: i64, op: i64, rhs: i64) -
     var out_mask: i64 = 0;
     for i in 0..n {
         let valid = (valid_mask & (1 << i)) != 0;
-        if valid && core::cmp_val(op, vals[i], rhs) {
+        if valid && column_filter_core::cmp_val(op, vals[i], rhs) {
             m += 1;
             out_mask = out_mask | (1 << i);
         }
