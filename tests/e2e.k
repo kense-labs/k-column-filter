@@ -10,5 +10,8 @@ fn main() {
     let bad = column_filter::filter_rows(vs[..], 7, 3, 9, 10);
     assert(!bad.ok && bad.rc == 1);
     assert(column_filter::filter_diagnostic(bad.rc) == "invalid comparison operator or row count");
+    // edge coverage
+    let r_lt = column_filter::filter_rows(vs[..], 7, 3, 3, 25);
+    assert(r_lt.ok && r_lt.matched == 2 && r_lt.mask == 3);
     print("E2E OK");
 }
