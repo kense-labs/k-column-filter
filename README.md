@@ -1,6 +1,6 @@
 # k-column-filter
 
-K0728 · 向量化筛选 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0728 · 向量化筛选 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 向量化列筛选内核，支持 EQ/GT/GE/LT 比较并遵循 SQL 三值逻辑（NULL 行永不满足条件），返回命中掩码与计数。
 
@@ -11,7 +11,7 @@ K0728 · 向量化筛选 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import column_filter;`：
 
 ```sh
-k add kense-labs/k-column-filter --version "^0.1.0"
+k add kense-labs/k-column-filter --version "^0.1.1"
 k lock
 k audit
 ```
